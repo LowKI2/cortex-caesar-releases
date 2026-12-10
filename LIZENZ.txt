@@ -1,0 +1,35 @@
+Cortex Caesar – Lizenz (Freeware)
+=================================
+
+Copyright (c) 2026 BZi Studio. Alle Rechte vorbehalten.
+
+1. Nutzung
+   Du darfst Cortex Caesar kostenlos nutzen – privat, in Vereinen, Communities und Unternehmen,
+   auf beliebig vielen eigenen Rechnern und für beliebig viele eigene Discord-Server.
+
+2. Weitergabe
+   Du darfst das unveränderte Download-Paket kostenlos weitergeben. Am liebsten verlinkst du
+   die offizielle Seite: https://github.com/LowKI2/cortex-caesar-releases
+
+3. Nicht erlaubt
+   - das Programm verändern, dekompilieren oder zurückentwickeln, soweit das Gesetz es nicht
+     ausdrücklich erlaubt (§§ 69d, 69e UrhG bleiben unberührt),
+   - es verkaufen, vermieten oder gegen Entgelt anbieten,
+   - es unter anderem Namen oder als eigenes Produkt anbieten.
+
+4. Beta, keine Gewähr
+   Cortex Caesar ist eine Testversion und wird kostenlos und ohne Gewähr bereitgestellt.
+   Teste Änderungen zuerst auf einem Test-Server. Für Schäden haftet BZi Studio nur bei Vorsatz
+   und grober Fahrlässigkeit. Unberührt bleiben die Haftung für Schäden aus der Verletzung des
+   Lebens, des Körpers oder der Gesundheit, nach dem Produkthaftungsgesetz und nach anderen
+   zwingenden gesetzlichen Vorschriften.
+
+5. Discord
+   Cortex Caesar ist ein unabhängiges Projekt ohne Verbindung zu Discord Inc. Du bist für deinen
+   Bot und die Einhaltung der Discord-Bedingungen auf deinem Server selbst verantwortlich.
+
+6. Drittanbieter
+   Die Programme enthalten Python und weitere Komponenten unter ihren eigenen Lizenzen
+   (siehe DRITTANBIETER.txt im Download-Paket). Diese Lizenz gilt nur für Cortex Caesar selbst.
+
+7. Es gilt deutsches Recht, soweit dem keine zwingenden Verbraucherschutzvorschriften entgegenstehen.
